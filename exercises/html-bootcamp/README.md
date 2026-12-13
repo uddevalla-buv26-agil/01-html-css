@@ -11,6 +11,7 @@ Tänk på taggar som speciella ord eller instruktioner i HTML-koden som hjälper
 ***start-tagg   text   slut-tagg***
 
 | Tagg | Förklaring |
+| --- | --- |
 | p | Detta skapar en paragraf, (block-element) |
 | ul | Detta skapar en punktlista, [Exempel](https://www.w3schools.com/html/tryit.asp?filename=tryhtml_lists_unordered) |
 | ol | Detta skapar en numrerad lista, [Exempel](https://www.w3schools.com/html/tryit.asp?filename=tryhtml_lists_ordered) |
