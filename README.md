@@ -22,4 +22,4 @@ I detta repo hittar du:
 
 * [VSCode Bootcamp](./exercises/vscode-bootcamp/)
 * [HTML Bootcamp](./exercises/html-bootcamp/)
-* [Övningskompendium uppgift 1-4](https://docs.google.com/document/d/1-EUfB44E7EI0BF1WefzsmrE4OlIq3CFj4JqRvwKbCAQ/edit?usp=sharing)
+* [Övningskompendium uppgift 1.1-1.4](https://docs.google.com/document/d/1-EUfB44E7EI0BF1WefzsmrE4OlIq3CFj4JqRvwKbCAQ/edit?usp=sharing)
