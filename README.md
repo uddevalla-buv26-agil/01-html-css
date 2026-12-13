@@ -6,6 +6,11 @@ I detta repo hittar du:
 * Veckans mål
 * Veckans övningar
 
+## Lektioner
+
+* [Måndag 14 december](./lecture-14-dec/README.md)
+* [Tisdag 15 december](./lecture-15-dec/README.md)
+
 ## Veckomål
 
 * Förstå kursens mål och hur den examineras
