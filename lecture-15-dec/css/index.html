@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="se">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title> CSS exempel </title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<h1> CSS demo </h1>
+
+	<p> Inline element används <strong class="strong-text"> inuti löpande text </strong>. De bryter inte av innehållet. <b class="strong-text">Bold-taggen</b> gör samma sak men är inte semantisk. </p>
+
+	<div class="block-demo">
+		<p> Block-element fyller ut hela det tillgängliga utrymmet - i sidled. </p>
+		<p class="strong-text"> Varje nytt block-element kommer på en ny rad. </p>
+		<p> Vilket regel som dominerar avgörs av specificitet. </p>
+	</div>
+
+	<div class="box border-box"> border-box 200px </div>
+	<div class="box content-box"> content-box 200px </div>
+
+	<p class="specifik" id="specific-id" style="background-color: hotpink;"> Specificity example </p>
+
+
+	<p class="flexibel"> Varma hälsningar </p>
+
+	Utanför boxen
+	<div class="em-demo">
+		1em
+		<div class="em-demo">
+			1em
+			<div class="em-demo">
+				1em
+				<div class="em-demo">
+					1em
+				</div>
+			</div>
+		</div>
+	</div>
+</body>
+</html>

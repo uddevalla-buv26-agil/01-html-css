@@ -27,5 +27,5 @@ Rekommenderad läsning:
 + [The Definitive Guide to CSS Cascading and Specificity](https://painlesscss.com/guide-to-css-specificity.html)
 + [CSS Specificity](https://www.w3schools.com/css/css_specificity.asp)
 + [Specificity - CSS: Cascading Style Sheets | MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/Specificity)
-
++ [Git-instruktion](https://lejonmanen.github.io/git-instruktion/) - guide till olika webbtekniker, bland annat Git - [alternativ länk](https://lejonmanen.github.io/git-instruktion/)
 ---
